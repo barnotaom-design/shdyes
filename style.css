@@ -1,0 +1,262 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0px auto;
+}
+
+.courses-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.courses-wrapper .courses-title {
+  font-size: 48px;
+  font-weight: 600;
+  color: #00aaff;
+}
+
+.btns-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.courses-btn {
+  background: #fff;
+  color: #818c96;
+  border: 1px solid #818C96;
+  padding: 12px 30px;
+  border-radius: 5px;
+
+}
+
+.active{
+  background: #00aaff;
+  color: #fff;
+  border: none;
+}
+
+.grid-container{
+  display: grid;
+  grid-template-columns: repeat(4,300px);
+  gap: 20px;
+}
+
+.gird-item{
+  box-shadow: 0 0 5px black;
+  padding: 20px;
+  display: flex;
+
+  flex-direction: column;
+  gap: 12px;
+  border-radius: 10px;
+}
+
+
+.item-date{
+  color: #818C96;
+}
+
+.card-title{
+  color: #00aaff;
+}
+
+.card-text{
+  color: #818c96;
+}
+.item-btns{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.prices{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.discount-price{
+  color: rgb(255, 132, 0);
+}
+
+
+
+body {
+    background-color: #ffffff;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* 1. OUR SERVICES BO'LIMI */
+header{
+background-color: white;
+padding: 20px 0px;
+
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+.link{
+    text-decoration: none;
+    color: #01203f;
+}
+.nav-btn{
+border: none;
+background: #ffffff;
+color: blue;
+font-size: 15px;
+padding: 15px 30px;
+border-radius: 10px;
+box-shadow: 0 0 5px rgba(5, 24, 163, 0.674);
+}
+.btn{
+  border: none;
+background: #0400ffea;
+color: white;
+font-size: 15px;
+padding: 15px 30px;
+border-radius: 10px;
+box-shadow: 0 0 5px rgba(5, 24, 163, 0.674)
+}
+.Homee{
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-img{
+     width: 500px;
+    float: right;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    height: 600px;
+    margin-top: 100px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 42px;
+    height: 16px;
+    object-fit: contain;
+}
+/* Asosiy Hero seksiyasi */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    gap: 40px;
+    font-family: sans-serif;
+}
+
+/* Chap tarafdagi matnlar qismi */
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    font-weight: 800;
+    color: #111;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 .blue {
+    color: #007bff;
+}
+
+.hero-content p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 480px;
+}
+
+/* Tugma */
+.btn-get-started {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.btn-get-started:hover {
+    background-color: #0056b3;
+}
+
+/* O'ng tarafdagi dumaloq rasm qismi */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.image-circle {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    background-color: #e0f0ff; /* Rasm ortidagi doira foni */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 4px solid #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.image-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobil qurilmalar uchun moslashuvchanlik (Responsive) */
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content p {
+        margin: 0 auto 30px auto;
+    }
+    .image-circle {
+        width: 280px;
+        height: 280px;
+    }
+}
